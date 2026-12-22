@@ -40,7 +40,8 @@
     "LICENSE"
   ],
   "devDependencies": {
-    "dotenv": "^18.0.8"
+    "dotenv": "^18.0.8",
+    "wrangler": "^4.145.0"
   },
   "overrides": {
     "tar": "^7.5.1",
@@ -67,7 +68,10 @@
     "nanoid": "^3.3.18",
     "toml": "^5.0.1",
     "source-map-js": "1.2.2",
-    "proxy-addr": "2.0.8"
+    "proxy-addr": "2.0.8",
+    "@remix-run/dev": {
+      "wrangler": "$wrangler"
+    }
   },
   "allowScripts": {
     "sharp": true
